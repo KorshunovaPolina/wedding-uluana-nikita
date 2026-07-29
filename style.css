@@ -1,0 +1,927 @@
+﻿* {
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+
+body {
+
+    margin: 0;
+
+    background-color: #65705A;
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-weight: 300;
+
+}
+
+
+
+h1,
+h2,
+h3 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-weight: 400;
+
+    margin: 0;
+
+}
+
+
+
+h2 {
+
+    font-size: 60px;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+p {
+
+    line-height: 1.8;
+
+}
+
+
+
+
+/* боковые подписи */
+
+
+.side-note {
+
+    position: fixed;
+
+    top: 50%;
+
+    writing-mode: vertical-rl;
+
+    font-size: 12px;
+
+    letter-spacing: 5px;
+
+    color: #8A907F;
+
+    z-index: 10;
+
+}
+
+
+
+.side-note.left {
+
+    left: 25px;
+
+    transform: rotate(180deg);
+
+}
+
+
+
+.side-note.right {
+
+    right: 25px;
+
+}
+
+
+
+
+
+/* декоративные элементы */
+
+
+.decor {
+
+    font-size: 35px;
+
+    color: #A8AE98;
+
+    margin: 30px;
+
+}
+
+
+
+.section-label {
+
+    text-transform: uppercase;
+
+    letter-spacing: 5px;
+
+    font-size: 12px;
+
+    color: #8A907F;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+
+
+/* главный экран */
+
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    padding: 40px 20px;
+
+    background-image: 
+    linear-gradient(
+        rgba(247,243,236,0.55),
+        rgba(247,243,236,0.55)
+    ),
+    url("images/hero.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+.hero-content {
+
+    max-width: 800px;
+
+}
+
+
+
+.small-title {
+
+    text-transform: uppercase;
+
+    letter-spacing: 4px;
+
+    font-size: 13px;
+
+}
+
+
+
+.hero h1 {
+
+    font-size: 110px;
+
+    line-height: 1;
+
+    margin: 40px 0;
+
+    color: #34483B;
+
+}
+
+
+
+.hero h1 span {
+
+    display: block;
+
+    font-size: 55px;
+
+    margin: 10px;
+
+    font-style: italic;
+
+}
+
+
+
+.date {
+
+    font-size: 20px;
+
+    letter-spacing: 5px;
+
+}
+
+
+
+.heart {
+
+    font-size: 45px;
+
+    margin: 30px;
+
+    color: #A88F7A;
+
+}
+
+
+
+.quote {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 28px;
+
+    max-width: 450px;
+
+    margin: auto;
+
+}
+
+
+
+.scroll {
+
+    position: absolute;
+
+    bottom: 20px;
+
+    font-size: 25px;
+
+}
+
+
+
+
+/* Таймер */
+
+
+.timer-section {
+
+    min-height: 50vh;
+
+    padding: 100px 20px;
+
+    text-align: center;
+
+    background: #F1ECE2;
+
+}
+
+
+
+.timer {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 50px;
+
+    margin-top: 60px;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.timer div {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+
+.timer span {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 70px;
+
+    color: #34483B;
+
+}
+
+
+
+.timer small {
+
+    text-transform: uppercase;
+
+    letter-spacing: 3px;
+
+    font-size: 12px;
+
+    color: #8A907F;
+
+}
+
+
+
+
+
+
+
+/* Локация */
+
+
+.location {
+
+    padding: 120px 20px;
+
+    text-align: center;
+
+    position: relative;
+
+}
+
+
+
+.location-image {
+
+    max-width: 900px;
+
+    margin: 50px auto;
+
+}
+
+
+
+.location-image img {
+
+    width: 100%;
+
+    height: 550px;
+
+    object-fit: cover;
+
+}
+
+
+.location-text h2 {
+
+    color: #D8CBB7;
+
+}
+
+
+.location-text h3 {
+
+    font-size: 45px;
+
+    margin-bottom: 15px;
+
+    color: #D8CBB7;
+
+}
+
+
+
+.location-text p {
+
+    font-size: 18px;
+
+    color: #D8CBB7;
+
+}
+
+
+
+.button {
+
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 16px 45px;
+
+    border: 1px solid #34483B;
+
+    background: transparent;
+
+    text-decoration: none;
+
+    letter-spacing: 3px;
+
+    font-size: 13px;
+
+    transition: 0.4s;
+
+    cursor: pointer;
+
+    color: #D8CBB7;
+
+}
+
+
+
+.button:hover {
+
+    background: #34483B;
+
+    color: #D8CBB7;
+
+}
+
+
+
+
+
+
+
+/* Детали */
+
+
+.details {
+
+    padding: 120px 20px;
+
+    background: #F1ECE2;
+
+    text-align: center;
+
+}
+
+
+
+.details-wrapper {
+
+    max-width: 900px;
+
+    margin: 60px auto 0;
+
+}
+
+
+
+.detail-card {
+
+    padding: 50px 20px;
+
+}
+
+
+
+.icon {
+
+    font-size: 40px;
+
+    color: #A88F7A;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.detail-card h3 {
+
+    font-size: 45px;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+.detail-card p {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    font-size: 17px;
+
+    color: #5C6256;
+
+}
+
+
+
+.detail-card:not(:last-child) {
+
+    border-bottom: 1px solid #D5CFC2;
+
+}
+
+/* Напитки */
+
+
+.drinks {
+
+    padding: 120px 20px;
+
+    text-align: center;
+
+}
+
+
+
+.subtitle {
+
+    max-width: 500px;
+
+    margin: 20px auto 50px;
+
+    color: #D8CBB7;
+
+}
+
+
+
+.drink-form {
+
+    max-width: 450px;
+
+    margin: auto;
+
+}
+
+
+
+.name-field {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    margin-bottom: 40px;
+
+    font-size: 16px;
+
+    color: #D8CBB7;
+}
+
+
+
+.name-field input,
+
+
+.other input[type="text"] {
+
+    padding: 15px;
+
+    border: 1px solid #CFC7B8;
+
+    background: transparent;
+
+    font-family: 'Montserrat', sans-serif;
+
+    text-align: center;
+
+    font-size: 15px;
+
+    color: #D8CBB7;
+
+}
+
+
+
+.checkboxes {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    text-align: left;
+
+}
+
+
+
+.checkboxes label {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    font-size: 17px;
+
+    color: #D8CBB7;
+
+}
+
+
+
+.checkboxes input[type="checkbox"] {
+
+    width: 18px;
+
+    height: 18px;
+
+}
+
+
+
+.other {
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.other input[type="text"] {
+
+    width: 100%;
+
+}
+
+
+
+
+
+/* Финальный экран */
+
+
+.final {
+
+    min-height: 70vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background: #34483B;
+
+    color: #F7F3EC;
+
+}
+
+
+
+.final h2 {
+
+    font-size: 80px;
+
+}
+
+
+
+.final h2 span {
+
+    display: block;
+
+    font-size: 50px;
+
+    font-style: italic;
+
+}
+
+
+
+.final-date {
+
+    letter-spacing: 5px;
+
+}
+
+
+
+.thank {
+
+    max-width: 400px;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 28px;
+
+}
+
+
+
+
+
+
+
+/* Плавающие элементы */
+
+
+.floating-heart,
+
+.floating-flower {
+
+    position: absolute;
+
+    color: #A8AE98;
+
+    font-size: 40px;
+
+}
+
+
+
+.heart-one {
+
+    top: 35%;
+
+    left: 8%;
+
+}
+
+
+
+.heart-two {
+
+    bottom: 20%;
+
+    right: 10%;
+
+}
+
+
+
+.flower-one {
+
+    top: 20%;
+
+    right: 5%;
+
+}
+
+
+
+.flower-two {
+
+    bottom: 10%;
+
+    left: 5%;
+
+}
+
+
+
+
+
+
+
+/* Мобильная версия */
+
+
+@media (max-width: 768px) {
+
+
+
+.side-note {
+
+    display: none;
+
+}
+
+
+
+h2 {
+
+    font-size: 42px;
+
+}
+
+
+
+.hero h1 {
+
+    font-size: 65px;
+
+}
+
+
+
+.hero h1 span {
+
+    font-size: 40px;
+
+}
+
+
+
+.quote {
+
+    font-size: 23px;
+
+}
+
+
+
+.timer {
+
+    gap: 25px;
+
+}
+
+
+
+.timer span {
+
+    font-size: 50px;
+
+}
+
+
+
+.location-image img {
+
+    height: 350px;
+
+}
+
+
+
+.detail-card h3 {
+
+    font-size: 36px;
+
+}
+
+
+
+.final h2 {
+
+    font-size: 55px;
+
+}
+
+
+
+.final h2 span {
+
+    font-size: 35px;
+
+}
+
+
+
+}
+.final {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+
+.final-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+
+    linear-gradient(
+        rgba(52,72,59,0.55),
+        rgba(52,72,59,0.55)
+    ),
+
+    url("images/final.jpg");
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    z-index: 0;
+
+}
+
+
+
+.final > *:not(.final-image) {
+
+    position: relative;
+
+    z-index: 1;
+
+}
